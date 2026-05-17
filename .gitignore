@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# OS / editor
+.DS_Store
+.claude/
+
+# Generated artifacts (checkpoints, rollouts, eval logs)
+outputs/
+pusht/outputs/
+*.mp4
+*.safetensors
+
+# Training / experiment logs
+wandb/
+logs/
+*.log
