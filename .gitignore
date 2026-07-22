@@ -16,6 +16,8 @@ wheels/
 # Generated artifacts (checkpoints, rollouts, eval logs)
 outputs/
 pusht/outputs/
+**/.libero/
+libero/outputs/
 *.mp4
 *.safetensors
 
